@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="DirectPoint.BusinessLogic/DirectPoint.BusinessLogic.csproj" />
+  <Project Path="DirectPoint.DataAccess/DirectPoint.DataAccess.csproj" />
+  <Project Path="DirectPoint.UI/DirectPoint.UI.csproj" />
+</Solution>
