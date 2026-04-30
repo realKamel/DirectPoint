@@ -1,6 +1,6 @@
 namespace DirectPoint.DataAccess.Persistence.Entities;
 
-internal class Office : Entity
+public class Office : Entity
 {
     public string? City { get; set; }
     public string? Phone { get; set; }

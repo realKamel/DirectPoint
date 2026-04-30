@@ -1,6 +1,6 @@
 namespace DirectPoint.DataAccess.Persistence.Entities;
 
-internal class Order : Entity
+public class Order : Entity
 {
     public DateTimeOffset? OrderDate { get; set; }
     public DateTimeOffset? RequiredDate { get; set; }

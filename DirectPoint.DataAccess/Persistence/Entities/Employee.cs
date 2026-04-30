@@ -1,6 +1,6 @@
 namespace DirectPoint.DataAccess.Persistence.Entities;
 
-internal class Employee : Entity
+public class Employee : Entity
 {
     public string? FirstName { get; set; }
     public string? LastName { get; set; }
@@ -23,6 +23,4 @@ internal class Employee : Entity
     //employee - office
     public Office? Office { get; set; }
     public int? OfficeId { get; set; }
-
-
 }

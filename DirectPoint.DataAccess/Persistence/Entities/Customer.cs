@@ -1,6 +1,6 @@
 namespace DirectPoint.DataAccess.Persistence.Entities;
 
-internal class Customer : Entity
+public class Customer : Entity
 {
     public string? Name { get; set; }
     public string? FirstName { get; set; }

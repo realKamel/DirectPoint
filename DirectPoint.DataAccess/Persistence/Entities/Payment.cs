@@ -1,6 +1,6 @@
 namespace DirectPoint.DataAccess.Persistence.Entities;
 
-internal class Payment
+public class Payment
 {
     public required Guid CheckNumber { get; set; }
     public DateTimeOffset? PaymentDate { get; set; }

@@ -1,6 +1,6 @@
 namespace DirectPoint.DataAccess.Persistence.Entities;
 
-internal class Product : Entity
+public class Product : Entity
 {
     public string? Name { get; set; }
     public int? Scale { get; set; }

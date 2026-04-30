@@ -1,6 +1,6 @@
 namespace DirectPoint.DataAccess.Persistence.Entities;
 
-internal class ProductLine : Entity
+public class ProductLine : Entity
 {
     public string? Description { get; set; }
     public string? ImageUrl { get; set; }
